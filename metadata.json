@@ -1,0 +1,6 @@
+{
+  "name": "시니어 일자리 나침반",
+  "description": "12가지 생활 성향 질문으로 나에게 꼭 맞는 MBTI 시니어 일자리와 활동 방식을 찾아주는 시니어 일자리 성향 테스트",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
